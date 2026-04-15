@@ -1,0 +1,18 @@
+{
+  "mcpServers": {
+    "snowflake_citibike": {
+      "command": "/Users/<YOUR_USERNAME>/.local/bin/uvx",
+      "args": ["--from", "mcp_snowflake", "mcp-snowflake"],
+      "env": {
+        "SNOWFLAKE_AUTH_TYPE": "private_key",
+        "SNOWFLAKE_ACCOUNT": "<YOUR_ACCOUNT>",
+        "SNOWFLAKE_USER": "MCP_USER",
+        "SNOWFLAKE_PRIVATE_KEY_PATH": "/Users/<YOUR_USERNAME>/.snowflake/mcp_user_rsa_key.p8",
+        "SNOWFLAKE_WAREHOUSE": "MCP_WH",
+        "SNOWFLAKE_ROLE": "MCP_ROLE",
+        "SNOWFLAKE_DATABASE": "CITIBIKE",
+        "SNOWFLAKE_SCHEMA": "PUBLIC"
+      }
+    }
+  }
+}

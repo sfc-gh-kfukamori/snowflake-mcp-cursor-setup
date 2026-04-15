@@ -1,0 +1,16 @@
+# Snowflake 秘密鍵 (絶対にコミットしない)
+*.p8
+*.pem
+*.key
+*.pub
+
+# 実際の認証情報が含まれる mcp.json (例ファイルのみコミット)
+cursor/mcp.json
+
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.pyc
+.env
